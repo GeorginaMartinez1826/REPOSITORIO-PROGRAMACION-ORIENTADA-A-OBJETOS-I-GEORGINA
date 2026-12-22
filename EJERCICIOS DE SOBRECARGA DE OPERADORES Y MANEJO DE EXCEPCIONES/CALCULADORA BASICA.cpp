@@ -2,9 +2,9 @@
 #include <stdexcept> 
 using namespace std; 
 int main() { 
-    double a, b, resultado = 0; 
+    double a, b, resultado; 
     int operacion; 
-    cout<<" Ingrese dos numeros y su operacion (ejm. 1 + 2): "<<endl; 
+    cout<<" Ingrese dos numeros: "; 
     cin>>a>>b;
     
     cout<<" 1. Suma"<<endl;
@@ -30,10 +30,8 @@ int main() {
                 resultado = a / b; 
                 break; 
                     
-            default: {
-                cout<<" Operacion no valida"; 
-                break;
-            }
+            default: 
+                throw runtime_error(" Operacion no valida"); 
         } 
         cout<<" Resultado: "<<resultado<<endl; 
     } 

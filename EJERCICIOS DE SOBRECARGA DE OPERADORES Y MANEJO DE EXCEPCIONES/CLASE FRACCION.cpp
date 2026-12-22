@@ -10,6 +10,10 @@ class Fraccion {
         if (d == 0) {
             throw runtime_error("No es posible dividir entre 0");
         }
+        if (d < 0) {
+            n = -n;
+            d = -d;
+        }
         numerador = n;
         denominador = d;
     }
